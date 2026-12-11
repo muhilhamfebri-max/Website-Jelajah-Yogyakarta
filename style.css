@@ -1,0 +1,478 @@
+/*mengatur seluruh halaman */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial,sans-serif;
+    margin: 0;
+    background-color: #72664d;
+    color: #333;
+}
+
+/* Header */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: #05b974;
+    color: rgb(2, 2, 2);
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* Navigasi */
+
+nav {
+
+    position: sticky;
+    top: 120px;
+
+    z-index: 900;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+
+    width: 100%;
+    min-height: 70px;
+
+    background-color: rgb(68, 146, 83);
+
+    gap: 20px;
+
+    border-bottom: 2px solid #000000;
+}
+
+/* menu navigasi */
+nav a {
+    margin: 0;
+    padding: 12px 25px;
+
+    font-weight: bold;
+    color: rgb(10, 10, 10);
+
+    cursor: pointer;
+
+    border-radius: 20px;
+}
+
+/* efek ketika mouse diarahkan */
+nav a:hover {
+    background-color: rgb(41, 49, 45);
+    color: white;
+}
+
+/* main */
+
+main {
+    width: 90%;
+    margin: 25px auto;
+
+    display: flex;
+    flex-direction: row;
+    
+    gap: 20px;
+}
+
+/* sidebar */
+
+aside {
+    position: sticky;
+    top: 90px;
+    align-self: flex-start;
+    width: 30%;
+    min-height: 500px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+    text-decoration: none;
+}
+
+aside a {
+    text-decoration: none;
+    color: #176b5b;
+    padding :12px;
+    display: block;
+    margin: 8px 0;
+    background-color: rgb(255, 255, 255);
+}
+aside h3 {
+    color: green;
+    margin-top: 0;
+    border-bottom: 2px solid green;
+    padding-bottom: 10px;
+}
+
+aside p {
+   padding: 12px;
+   margin: 8px 0;
+   border-radius: 8px;
+   text-decoration: none;
+   background-color: #f0f5f3;
+   cursor: pointer;
+}
+
+aside p:hover {
+    background-color: #176b5b;
+    color: white;
+}
+
+/* content */
+
+section {
+    width: 70%;
+    min-height: 500px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+section h2 {
+    color:#176b5b;
+    font-size: 28px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+/* footer */
+footer {
+    background-color: #176b5b;
+    
+    color: white;
+    
+    text-align: center;
+    
+    padding: 10px;
+
+    margin-top: 10px;
+}
+
+footer p {
+    margin: 2px;
+}
+
+/* card */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+
+.card {
+    position: sticky;
+    z-index: 1;
+
+    width: 200px;
+    background-color: rgb(248, 244, 244);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.8);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #176b5b;
+    font-size: 24px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.card:hover {
+    position: relative;
+    z-index: 10;
+
+    transform: translateY(-5px);
+
+    transition: 0.3s;
+}
+
+}
+
+/* bagian atas footer */
+.footer-content {
+    width: 90%;
+    margin: auto;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px 0;
+}
+
+/* sosial media */
+.sosial-media {
+
+    right: 20px;
+    bottom: 20px;
+
+    display: flex;
+    justify-content: row;
+    align-items: center;
+    gap: 15px;
+}
+
+/* icon sosial media */
+.sosial-media img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* nama media */
+.sosial-media p {
+    margin: 5px 0 0;
+    font-size: 12px;
+}
+
+/* footer bawah */
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #f5f1f1;
+    padding: 10px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.sosial-media h3 {
+    margin-right: 10px;
+}
+
+/* item sosial media */ 
+
+.sosial-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* respon design untuk tablet dan hp */
+
+@media (max-width: 768px) {
+    /* header */
+    header {
+        padding: 20px;
+}
+
+header h1 {
+    font-size: 25px;
+}
+
+/* navigasi */
+
+nav {
+    top: 90px;
+
+    flex-wrap: wrap;
+
+    min-height: auto;
+
+    padding: 10px;
+
+    gap: 5px;
+}
+nav a {
+    padding : 10px 15px;
+    font-size: 14px;
+}
+
+/* main */
+
+main {
+    width: 95%;
+
+    flex-direction: column;
+
+    gap: 20px;
+}
+
+/* content */
+
+section {
+    width: 100%;
+    padding: 20px;
+}
+section h2 {
+    font-size: 2px;
+}
+
+/* card */
+.card-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    justify-content: center;
+    
+    gap: 15px;
+}
+.card {
+    width: calc(50% - 10px);
+}
+/* fotter*/
+
+.footer-content {
+    width: 90%;
+   
+    flex-direction: column;
+    
+    text-align: center;
+    
+    gap: 25px;
+}
+
+.footer-info {
+    width: 100%;
+}
+
+/* sosial-media */
+
+.sosial-media {
+    position: static;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+
+}
+
+/* TOMBOL SELENGKAPNYA */
+.btn-detail {
+    display: block;
+    width: fit-content;
+    margin: 10px auto 0;
+    padding: 10px 18px ;
+
+    background-color: #176b5b;
+    color: white;
+    text-decoration: none;
+
+    border-radius: 5px;
+    font-size: 14px;
+    text-align: center;
+    transition: 0.3s;
+}
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(41, 35, 35, 0.603);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.modal.show {
+    display: flex;
+}
+
+.modal-contant {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.contact-form {
+    margin-top: 30px;
+    padding: 18px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1)
+}
+
+.contact-form {
+    font-size: 13px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.form-group input
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 11px;
+    background-color: #176b5b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.contact-form button:hover {
+    background-color: #e7b051;
+    color: white;
+}
+
+
+

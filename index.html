@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>projek</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <!-- header -->
+     <header>
+        <h1> yogyakarata</h1>
+        <p> daerah istimewa yogyakarata dengan beragam adat jawa</p>
+        <div class="search-container">
+            <input type="text" id="searchInput"
+            placeholder="silahkan ketik pencarian">
+
+            <button onClick="cariData()">cari</button>
+
+        </div>
+     </header>
+
+    <nav>
+       <a href="index.html">Beranda</a>
+       <a href="#profil">profil</a>
+       <a href="#kontak">kontak</a>
+    </nav>
+    <main>
+    
+        <aside>
+            <h3>
+                <a href="#kuliner">KULINER</a>
+            </h3>
+               <p><a href="#nasi Gudeg"> nasi gudeg</a></p>
+                <p><a href="#klatak">sate Klathak</a></p>
+                <p><a href="#bakmi">bakmi jawa</a></p>
+            <h3>
+                <a href="#penginapan">penginapan</a>
+            </h3>
+                <p><a href="#Yabbiekayu Eco-Bungalows & Restaurant "> Yabbiekayu Eco-Bungalows & Restaurant</a></p>
+                <p><a href="#The Cangkringan Jogja Villas & Spa ">The Cangkringan Jogja Villas & Spa</a></p>
+                <p><a href="#Sawah Tamanan Villa & Resort">Sawah Tamanan Villa & Resort</a></p>
+             <h3>
+                <a href="#wisata">wisata</a>
+            </h3>
+                <p><a href="#candi Prambanan"> candi Prambanan</a></p>
+                <p><a href="#keraton yogyakarata">keraton yogyakarata</a></p>
+                <p><a href="#Taman Pintar Yogyakarta">Taman Pintar Yogyakarta</a></p>
+
+
+                  <!-- FORM KONTAK KAMI -->
+            <section id="kontak" class="contact-form">
+            
+            <h3>Kontak Kami</h3>
+                
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" name="nama"
+                            placeholder="Masukkan nama Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="Masukkan email Anda" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subjek">Subjek</label>
+                        <input type="text" id="subjek" name="subjek"
+                            placeholder="Subjek pesan" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan"
+                                placeholder="Tuliskan pesan Anda..."
+                                rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" id="sendButton">Kirim Pesan</button>
+                </form>
+            </div>
+            </section>
+
+                </form>
+                </div>
+                </section>
+            </aside>
+
+        <section>
+            
+            <h2>selamat datang di daerah istimewa yogyakarta</h2>
+            <P>
+                kunjungi yogyakarta untuk menikmati keindahan alam, 
+                budaya, dan kuliner yang khas. Temukan berbagai tempat wisata menarik, penginapan nyaman, dan makanan lezat yang akan membuat pengalaman Anda tak terlupakan.
+            </P>
+            <div class="card-container">
+                <div Class="card">
+                    <img src="2.jpg" alt="Gambar 2" width="50%">
+                    <h3>kuliner yogyakarata</h3>
+                    <p>kuliner khas yogyakarta</p>
+                    <button class="btn-detail" data-id="#kuliner yogyakarata">Selengkapnya</button>
+                </div>
+        
+                <div class="card">
+                    <img src="3.jpg" alt="Gambar 3" width="50%">
+                    <h3>wisata yogyakarta</h3>
+                    <p>tempat wisata menarik di yogyakarta</p>
+                    <button class="btn-detail" data-id="tempat wisata yogyakarta">Selengkapnya</button>
+                </div>
+                <div class="card">
+                    <img src="4.jpg" alt="Gambar 4" width="50%">
+                    <h3>tempat penginapan</h3>
+                    <p>penginapan nyaman di yogyakarta</p>
+                    <button class="btn-detail" data-id=" tempat penginapan">Selengkapnya</button>
+                </div>
+            </div>
+             <br>
+            <section id="profil" class="content-menu">
+                <h3>PROFIL</h3>
+                <img src="1.jpg">
+                <p>yogyakarata adalah daerah setingkat provinsi sekaligus nama ibu kotanya di bagian selatan pulau jawa,Indonesia
+                    secara administratif daerah istimewa yogyakarata memiliki status otonomi khusus karena sejarahnya sebagai kesultanan 
+                    yang bergabung dengan republik Indonesia sejak awal kemerdekaan sehingga jabatan gubernurnya dipegang secara turun temurun
+                    oleh sultan yogyakarata yang bertakhta.
+
+                </p>
+            </section>
+
+            <br>
+            <section id="kuliner" class="content-menu">
+
+                <h1>kuliner yogyakarata</h1>
+                    <p> Kuliner Yogyakarta dikenal luas dengan karakteristik cita rasa manis dan gurih 
+                        yang berakar kuat pada tradisi keraton serta budaya masyarakat Jawa.</p>
+                
+                    <div class="card-container">
+                
+                <div id="nasi Gudeg" Class="card">
+                    <img src="2.jpg" alt="nasi">
+                    <h3> nasi Gudeg </h3>
+                    <p>Gudeg adalah hidangan tradisional khas Yogyakarta dan Jawa Tengah yang terbuat dari nangka 
+                        muda (gori) yang dimasak perlahan bersama santan dan gula merah selama berjam-jam.</p>
+                        <a href="nasi" data-id="btn-detail"></a> 
+                </div>  
+            
+                 <div id="klatak" Class="card">
+                    <img src="12.jpg" alt="sate" >
+                    <h3> Sate Klathak </h3>
+                    <p>Sate Klathak adalah sate daging kambing muda khas Kabupaten Bantul, Yogyakarta,
+                        yang dibakar menggunakan tusuk dari jeruji besi sepeda dan hanya dibumbui garam serta merica. </p>
+                        <a href="sate" data-id="btn-detail"></a>
+                </div>
+                <div id="bakmi" class="card">
+                    <img src="13.jpg" alt="bakmi" >
+                    <h3> Bakmi Jawa </h3>
+                    <p> Bakmi Jawa adalah hidangan mie tradisional khas Jawa (khususnya Yogyakarta dan Jawa Tengah) 
+                        yang dimasak satu per satu di atas anglo (tungku tanah liat) menggunakan bara arang kayu. </p>
+                     <a href="bakmi" data-id="btn-detail"></a>
+                </div>    
+            </div>
+            </section>   
+            <br>
+            <section id="penginapan" class="content-menu">
+
+                <h1>  tempat penginapan </h1>
+                   <p> Yogyakarta menawarkan beragam pilihan penginapan populer mulai dari hotel mewah ramah <br> keluarga, 
+                    resor bernuansa alam di pinggir kota, hingga boutique hotel strategis di pusat kuliner. </p>
+                
+                   <div class="card-container">
+    
+                <div id="Yabbiekayu Eco-Bungalows & Restaurant" class="card">
+                    <img src="9.jpg" alt="Gambar 9" width="50%">
+                    <h3>Yabbiekayu Eco-Bungalows & Restaurant</h3>
+                    <p>Yabbiekayu Eco-Bungalows & Restaurant adalah penginapan berkonsep ramah lingkungan (eco-lodging) dan <br>
+                        restoran makanan sehat yang terletak di tengah pedesaan asri kawasan Tembi, Kabupaten Bantul, Yogyakarta.</p>
+                   <a href="hotel dan restoran" data-id="btn-detail"></a>
+                </div>
+                <div id="The Cangkringan Jogja Villas & Spa" class="card">
+                    <img src="4.jpg" alt="Gambar 4" width="50%">
+                    <h3> The Cangkringan Jogja Villas & Spa</h3>
+                    <p> The Cangkringan Jogja Villas & Spa adalah resor dan vila butik bintang 4 yang terletak di kawasan sejuk kaki Gunung Merapi, tepatnya di Jl.
+                        Raya Merapi Golf, Desa Umbulharjo, Cangkringan, Kabupaten Sleman, Yogyakarta.</p>
+                    <a href="cangkringan" data-id="btn-detail"></a>
+                </div>
+
+                     <div id="Sawah Tamanan Villa & Resort" class="card">
+                    <img src="10.jpg" alt="Gambar 10" width="50%">
+                    <h3>Sawah Tamanan Villa & Resort</h3>
+                    <p>Sawah Tamanan Villa & Resort adalah penginapan bernuansa alam yang dikelilingi
+                        hamparan sawah hijau dan taman tropis di kawasan Tamanan, Banguntapan, Kabupaten Bantul, Yogyakarta</p>
+                   <a href="sawah" data-id="btn-detail"></a>
+                </div>
+
+                </div>
+                </section>
+                <br>
+            <section id="wisata" class="content-menu">
+                <h1> wisata yogyakarata </h1>
+                    <p> jelajahi wisata di yogyakarata  </p>
+                <div class="card-container">
+
+                <div id="candi Prambanan" class="card">
+                    <img src="3.jpg" alt="Gambar 3" width="50%">
+                    <h3>candi Prambanan</h3>
+                    <p>candi Prambanan adalah kompleks candi Hindu terbesar di Indonesia yang dibangun pada abad <br>
+                        ke-9 Masehi untuk memuliakan Trimurti (tiga dewa utama dalam agama Hindu).</p>
+                        <a href="candi" data-id="btn-detail"></a>
+                </div>
+                <div id="keraton yogyakarata" class="card">
+                    <img src="8.jpg" alt="Gambar 8" width="50%">
+                    <h3>keraton yogyakarata</h3>
+                    <p>Keraton Ngayogyakarta Hadiningrat adalah istana resmi Kesultanan Ngayogyakarta Hadiningrat yang menjadi pusat <br>
+                        pemerintahan monarki sekaligus pusat pelestarian budaya Jawa di Kota Yogyakarta.</p>
+                       <a href="keraton" data-id="btn-detail"></a>
+                </div>
+                <div id="Taman Pintar Yogyakarta" class="card">
+                    <img src="11.jpg" alt="taman pintar yogyakarata">
+                    <h3>Taman Pintar Yogyakarta</h3>
+                    <p>Taman Pintar Yogyakarta adalah pusat wisata edukasi sains dan teknologi 
+                        interaktif yang dirancang untuk anak-anak hingga pelajar di pusat Kota Yogyakarta.</p>
+                    <a href="taman pintar" data-id="btn-detail"></a>
+                </div>
+            </section>
+    </main>
+    
+    
+    <footer>
+    
+    <div class="footer-content">
+         <div class="footer-bottom">
+        <h3>explore rembang</h3>
+        <p>cbulat explore rembang</p>
+        <p>jelajahi . nikmati. kenali rembang</p>
+    </div>
+            
+        <div class="sosial-media"> 
+           
+            <p>kunjungi kami</p>
+        </div>
+        
+        <div class="sosial item">
+            <a href="#">
+        <img src="5.png" alt="Instagram" width="50px" height="50px"></a>
+        <p>Instagram</p>
+        </div>
+        <div class="sosial item">
+            <a href="#">
+            <img src="6.png" alt="TikTok" width="50px" height="50px"></a>
+            <p>TikTok</p>
+        </div>
+        <div class="sosial item">
+            <a href="#">
+            <img src="7.png" alt="Facebook" width="50px" height="50px"></a>
+            <p>Facebook</p>
+        </div>
+
+    </div>
+        <div class="footer-bottom">
+        <p>yogyakarata. Indonesia</p>
+    </div>
+  </footer>
+
+     <!-- MODAL DETAIL DESTINASI -->
+    <div class="modal" id="detailModal">
+        <div class="modal-contant">
+            <button class="modal-close" id="closeModal" arial-label="tutup">&times;</button>
+            <img src="" alt="" id="modalImage">
+            <div class="modal-body">
+                <span class="card-Category" id="modalCategory"></span>
+                <h3 id="modalTitle"></h3>
+                <p class="card-Location" id="modalLocation"></p>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
+
